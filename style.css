@@ -7,7 +7,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: rgb(246, 232, 224);
-    
+
 }
 
 main {
@@ -52,7 +52,7 @@ section {
     padding: 10px;
     margin-top: 60px;
     margin-bottom: 60px;
-    
+
 
 }
 
@@ -185,16 +185,17 @@ section {
     position: fixed;
     bottom: 0px;
     background-color: rgb(226, 239, 250);
-    width: 470px ;
+    width: 480px;
     gap: 20px;
     padding: 10px;
     justify-content: space-around;
 
-    
+
 }
-#icone_end{
+
+#icone_end {
     font-size: 25px;
-    
+
 }
 
 #my_profile {
